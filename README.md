@@ -83,23 +83,3 @@ Contributions are welcome. Please open an issue or PR describing your change.
 If this project isn’t already a Git repository:
 
 ```bash
-git init
-git add .
-git commit -m "Initial commit: agentic-langgraph examples"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<your-repo>.git
-git push -u origin main
-```
-
-If it’s already a Git repo (this folder has a `.git/` directory), just push:
-
-```bash
-git add .
-git commit -m "Tidy comments and README"
-git push
-```
-
-### License
-
-Add your preferred license (e.g., MIT, Apache-2.0) to a `LICENSE` file.
-
