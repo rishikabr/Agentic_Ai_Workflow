@@ -1,0 +1,15 @@
+langgraph 
+langchain
+langsmith
+python-dotenv
+langchain-groq
+langchain-tavily
+langchain_community
+langgraph-cli[inmem]
+pymupdf
+scikit-learn
+torch
+transformers
+pillow
+faiss-cpu
+langchain-openai
