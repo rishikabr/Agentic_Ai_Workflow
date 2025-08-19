@@ -74,12 +74,4 @@ Open them with Jupyter or VS Code to explore interactive examples.
 - Python: `>=3.11`
 - Key libraries: `langgraph`, `langchain`, `langchain-groq`, `langchain-tavily`, `langsmith`, `python-dotenv`, `ipykernel`
 
-### Contributing
 
-Contributions are welcome. Please open an issue or PR describing your change.
-
-### Putting This Code on GitHub
-
-If this project isn’t already a Git repository:
-
-```bash
